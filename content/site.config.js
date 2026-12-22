@@ -162,12 +162,12 @@ window.WEDDING_SITE_CONFIG = {
         hero: "assets/images/user-photos/photo-01.jpg",
         story: "assets/images/user-photos/photo-03.jpg",
         gallery: [
-            "assets/images/user-photos/photo-04.jpg",
             "assets/images/user-photos/photo-02.jpg",
+            "assets/images/user-photos/photo-03.jpg",
+            "assets/images/user-photos/photo-04.jpg",
             "assets/images/user-photos/photo-05.jpg",
             "assets/images/user-photos/photo-06.jpg",
-            "assets/images/user-photos/photo-07.jpg",
-            "assets/images/user-photos/photo-08.jpg"
+            "assets/images/user-photos/photo-07.jpg"
         ]
     },
 
@@ -175,12 +175,12 @@ window.WEDDING_SITE_CONFIG = {
         style: "neutral",
         // Neutral labels only — no subject or event detail is claimed.
         captions: [
-            "Wedding photo 04",
             "Wedding photo 02",
+            "Wedding photo 03",
+            "Wedding photo 04",
             "Wedding photo 05",
             "Wedding photo 06",
-            "Wedding photo 07",
-            "Wedding photo 08"
+            "Wedding photo 07"
         ]
     }
 };
