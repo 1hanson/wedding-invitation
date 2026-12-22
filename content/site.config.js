@@ -42,20 +42,20 @@ window.WEDDING_SITE_CONFIG = {
     },
 
     date: {
-        // Owner supplied 03/06/24, confirmed as 3 June 2024 (DD/MM/YY).
+        // Owner-confirmed date: 3 June 2027 (day/month 03/06 preserved).
         // No time was supplied for the date itself; existing event times below are preserved.
-        iso: "2024-06-03",
+        iso: "2027-06-03",
         display: {
-            weekday: "Monday",
+            weekday: "Thursday",
             day: "03",
-            monthYear: "June 2024",
-            full: "Monday, 3 June 2024"
+            monthYear: "June 2027",
+            full: "Thursday, 3 June 2027"
         },
-        // The event is in the past, so the countdown renders a past-event state.
-        isPast: true
+        // Future event: the countdown ticks down to the wedding date.
+        isPast: false
     },
 
-    rsvpDeadline: "28 May 2024",
+    rsvpDeadline: "28 May 2027",
 
     hero: {
         eyebrow: "Together with their families",
@@ -66,14 +66,14 @@ window.WEDDING_SITE_CONFIG = {
     events: {
         ceremony: {
             title: "Wedding Ceremony",
-            date: "Monday, 3 June 2024",
+            date: "Thursday, 3 June 2027",
             time: "2:00 PM", // existing time, unchanged
             venueLines: ["Lancaster"]
         },
         reception: {
             title: "Wedding Reception",
             badge: "Main Event",
-            date: "Monday, 3 June 2024",
+            date: "Thursday, 3 June 2027",
             time: "5:00 PM", // existing time, unchanged
             venueLines: ["Lancaster"]
         },
@@ -122,7 +122,7 @@ window.WEDDING_SITE_CONFIG = {
 
     footer: {
         quote: "With love, Sarah & Kenneth",
-        copyright: "© 2024 Sarah & Kenneth. Made with love."
+        copyright: "© 2027 Sarah & Kenneth. Made with love."
     },
 
     assets: {

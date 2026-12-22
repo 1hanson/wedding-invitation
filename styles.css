@@ -1671,6 +1671,29 @@ ul {
     .timeline-item:hover .timeline-content {
         transform: none;
     }
+
+    /* Keep the live 3-digit countdown inside narrow viewports. */
+    .countdown {
+        gap: 8px;
+    }
+
+    .countdown-divider {
+        display: none;
+    }
+
+    .countdown-box {
+        width: 58px;
+        height: 58px;
+    }
+
+    .countdown-item span {
+        font-size: 1.8rem;
+    }
+
+    .countdown-item small {
+        letter-spacing: 1px;
+        font-size: 0.6rem;
+    }
 }
 
 @media (min-width: 901px) and (max-height: 720px) {

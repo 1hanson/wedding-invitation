@@ -14,7 +14,7 @@ This project is a single-page digital invitation for one specific couple. Guests
 
 The site is built as plain HTML, CSS and JavaScript with no build step. Content is owned by the site owner; the original repository images are preserved, and the displayed photography uses owner-supplied photos. RSVP responses are stored permanently in Supabase rather than in the visitor's browser.
 
-Because the configured wedding date is `3 June 2024`, the countdown displays a past-event message instead of live ticking digits.
+Because the configured wedding date is `3 June 2027`, the countdown displays live ticking days, hours, minutes and seconds until the celebration.
 
 ---
 
@@ -23,7 +23,7 @@ Because the configured wedding date is `3 June 2024`, the countdown displays a p
 - **Invitation experience** — hero section with the couple's names, date, location, navigation and call-to-action buttons.
 - **Responsive design** — layout adapts from desktop to tablet and mobile breakpoints; the portrait hero becomes a full-width backdrop on small screens.
 - **Animated interactions** — scroll-reveal animations, restrained desktop hero parallax, smooth scrolling, hover transitions and lightbox fades. All motion respects the visitor's reduced-motion preference.
-- **Wedding countdown** — implemented with days, hours, minutes and seconds for a future date. With the current past date, it renders `Celebrated on Monday, 3 June 2024` instead of frozen zeroes.
+- **Wedding countdown** — implemented with days, hours, minutes and seconds for a future date. With the configured date of `Thursday, 3 June 2027`, it ticks down to the celebration and falls back to a past-event message once the date has passed.
 - **Couple's story** — a written story section paired with the supplied couple photograph.
 - **Photo gallery and lightbox** — six supplied photos in neutral-labeled tiles. The lightbox supports previous/next navigation, arrow keys, Escape, focus trapping and focus restoration.
 - **Event information** — ceremony and reception cards, dress code, a wedding-day timeline, seating information and a contact card with the phone number.
